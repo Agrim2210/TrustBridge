@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    color: #475569;
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, h4 {
+    color: #0f172a;
+    letter-spacing: -0.02em;
+  }
+}
+
+.soft-grid-bg {
+  background-image: radial-gradient(rgba(2, 132, 199, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
